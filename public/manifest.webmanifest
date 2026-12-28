@@ -1,0 +1,15 @@
+{
+ "name": "Team URDHO",
+ "short_name": "URDHO",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#0B1425",
+ "theme_color": "#0B1425",
+ "icons": [
+  {
+   "src": "/favicon/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
